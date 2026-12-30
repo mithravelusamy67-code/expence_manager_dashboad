@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root { --navy:#102a43; --blue:#1f5fbf; --line:#dde3ea; --muted:#627386; }
+body { background:#f5f7fa; color:#1b2a3a; font-family:Inter, system-ui, sans-serif; }
+h1, h2 { font-weight:600; color:var(--navy); margin-bottom:1rem; }
+
+#auth { max-width:400px; margin-top:12vh; padding:2rem; border:1px solid var(--line); border-top:5px solid var(--blue); border-radius:10px; }
+
+.topbar { display:flex; flex-wrap:wrap; align-items:center; gap:6px; padding:14px 18px; background:var(--navy); color:#fff; }
+.topbar strong { font-size:1.1rem; margin-right:16px; }
+.topbar a { color:#bcccdc; text-decoration:none; padding:8px 12px; border-radius:6px; font-weight:500; }
+.topbar a:hover { color:#fff; background:#1c3d5e; }
+.topbar a.active { color:#fff; background:var(--blue); }
+.page { display:none; }
+.page.active { display:block; }
+
+@media (min-width:900px) {
+  .topbar { position:fixed; inset:0 auto 0 0; width:230px; flex-direction:column; flex-wrap:nowrap; align-items:stretch; padding:24px 16px; }
+  .topbar strong { margin:0 0 24px 12px; }
+  #logout { margin-top:auto; }
+  #app main { margin-left:230px; max-width:calc(100% - 230px); padding:32px 40px; }
+}
+
+#home > p:first-child { color:var(--muted); }
+.balance { font-size:clamp(2.2rem,6vw,3.2rem); font-weight:700; color:var(--navy); margin-bottom:12px; }
+#home p:has(#totalIncome) { display:flex; flex-wrap:wrap; align-items:center; gap:12px; color:var(--muted); }
+#totalIncome, #totalExpense { font-size:1.4rem; background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 24px; margin-right:12px; }
+
+#txForm, #profileForm, #budget, #report .row { background:#fff; border:1px solid var(--line); border-radius:10px; }
+#txForm { padding:8px 8px 16px; margin-left:0; margin-right:0; }
+#profileForm { max-width:480px; padding:24px; }
+#budget.active { padding:24px; }
+#report .row { padding:20px 8px; row-gap:24px; }
+.table-responsive { background:#fff; border:1px solid var(--line); border-radius:10px; }
+.table { margin:0; }
+.table th { background:#eef2f7; font-weight:600; }
+.table th, .table td { padding:12px 16px; vertical-align:middle; }
+.table td button { margin-right:6px; }
+
+.form-control, .form-select { padding:10px 12px; border-color:var(--line); }
+.btn { font-weight:500; }
+.btn-primary { --bs-btn-bg:var(--blue); --bs-btn-border-color:var(--blue); --bs-btn-hover-bg:#184c99; --bs-btn-active-bg:#184c99; }
+.progress { height:14px; }
